@@ -4,7 +4,7 @@ Quest Board/Victory Points
 * +1 VP - AS KING - win the game
 * +1 VP - AS KNIGHT- King wins the game
 * +1 VP - AS KNIGHT - Become a Martyr/King has to win
-* +1 VP - AS ASSASSIN - Win the game by Killing the King for the win. (dealing the Deathblow ie. mill, damage)
+* +1 VP - AS ASSASSIN - Win the game by Killing the King.
 * +1 VP - AS USURPER - Win the Game by knocking the King and becoming the KING, then getting the KING win con.
 * +1 VP - AS KING - Cast Commander a second time
 * +1 VP - Defend the King via Block(s)in a combat step
@@ -26,6 +26,7 @@ Quest Board/Victory Points
 * +1 VP - First Blood, be the first to deal damage to an opponent
 * +1 VP - First one Eliminated 
 * +1 VP - Kill/remove/counter the commander of every other player in the game at least once
+* +1 VP - Kill/remove/counter the commander another player
 * +1 VP - eliminate an oppoent with commander damage
 * +1 VP - be the last player remaining in the game
 * +1 VP  - Be able to produce 25 or more mana in a turn
